@@ -2,11 +2,76 @@
 
 ## Game Overview
 
-- **Genre:** Isometric 3D arcade racing with vehicle building and progression elements
+- **Genre:** Isometric 3D story-driven racing sandbox with vehicle building and progression
 - **Game Engine:** Unity
-- **Perspective:** Isometric 3D
+- **Perspective:** Fixed isometric camera
 - **Setting:** An alternate Victorian-era world
-- **Racing:** Automobiles, sandships, blimps and other racing machines
+- **Initial Vehicles:** Cars, with the possibility of introducing other vehicle types later
+- **Core Activities:** Racing, vehicle customisation, exploration and life in the underground
+
+## Visual Direction
+
+The game will explore **sprite stacking** as a visual technique.
+
+Sprite stacking takes a 2D image or sprite, slices it into a series of layers, and stacks those slices with small offsets to create a pseudo-3D object. The result can retain the look and texture of 2D artwork while giving objects visible depth from an isometric viewpoint.
+
+This technique is part of the intended visual direction. It has not yet been selected for every object or implemented in the Unity project. We can assess where it works best as the art style develops.
+
+## Gameplay Direction
+
+Steampunk Racer is designed as a story-driven sandbox. The player has an overarching story to follow, but is free to explore the underground, earn a living, build vehicles and take part in races at their own pace.
+
+### The Player and the World
+
+- The player is an ordinary mechanic living in an explorable underground settlement.
+- The player can walk around on foot, explore and interact with residents, then get into their vehicle to drive.
+- The game begins in a relatively small settlement. Further districts can become accessible as the player progresses.
+- The player has one personal garage that serves as their home and workshop. It can be improved with better tools and equipment.
+- The player is free to choose how to spend their time. General mechanical repairs provide a dependable way to earn money when other opportunities are scarce.
+
+### Racing
+
+- Racing is a central activity, with both organised events and informal challenges.
+- Organised races can be discovered through contacts, posters and word of mouth.
+- Informal challenges allow the player to compete with other racers around the settlement.
+- Driving aims for a semi-realistic arcade feel: vehicles have weight and momentum, and their handling responds to their components, without becoming a full simulation.
+- Some races involve entry fees and greater financial risk in exchange for better rewards.
+- Racing incidents can damage vehicle components, but losing a race should not destroy hours of player progress.
+
+### Vehicle Building and Customisation
+
+- The player begins by building a car from discarded parts.
+- Customisation is part-based. Players collect, purchase and install components rather than assembling every mechanical detail by hand.
+- Components can include engines, transmissions, wheels and tyres, suspension, brakes and body parts.
+- Installed parts visibly change the vehicle's 3D appearance wherever practical.
+- Different components affect performance and handling, giving players meaningful choices.
+- Cars are the initial focus. Other vehicle types may be considered later.
+
+### Vehicle Condition
+
+Vehicle components have individual condition values. Damage can reduce performance, and components can be repaired in the player's garage or replaced when necessary. Visual wear can help communicate the vehicle's condition.
+
+### Earning Money and Finding Parts
+
+The player can make progress in several ways:
+
+- Complete general mechanical repairs for residents.
+- Scavenge useful components and materials.
+- Purchase parts from shops and traders.
+- Earn money or parts through races.
+- Take on odd jobs and receive payment or useful components.
+- Trade unwanted parts with other residents.
+
+No single activity should be mandatory for making a living or improving a vehicle.
+
+### Progression
+
+Progression is based on two complementary elements:
+
+- **Money** pays for parts, repairs, tools, garage improvements and race entry fees.
+- **Reputation** helps determine which racers, organisers and residents recognise the player, and which opportunities, races and areas become available.
+
+The game combines this open-ended progression with an overarching story about the underground and its growing class struggle. The player can pursue their own interests between major story events.
 
 ## Story
 
